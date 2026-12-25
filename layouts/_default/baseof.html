@@ -5,7 +5,7 @@
 {{- if and (hasPrefix $path "/post/") (ne $route "post") }}{{ $route = "article" }}{{ end -}}
 {{- if eq .Kind "404" }}{{ $route = "missing" }}{{ end -}}
 {{- $alias := index (dict "papers" "/publication/" "authors" "/people/" "tags" "/post/" "categories" "/post/" "publication_types" "/publication/" "event" "/post/" "event/example" "/post/" "tour" "/people/") $route -}}
-{{- $titles := dict "post" "Lab news" "publication" "Selected publications" "missing" "Page not found" "contact" "Contact & join" -}}
+{{- $titles := dict "post" "Lab news" "publication" "Publications" "missing" "Page not found" "contact" "Contact & join" -}}
 {{- $title := index $titles $route | default .Title -}}
 {{- $desc := "The Diao Lab at Duke University studies how genes, noncoding regulatory sequences, and the tissue environment guide cell fate during development, regeneration, and disease." -}}
 {{- $department := "Biochemistry & Cell Biology" -}}
