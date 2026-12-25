@@ -17,7 +17,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Undergraduate Student
+role: Undergraduate Student (Independent Research)
 
 # Organizations/Affiliations
 #organizations:
@@ -33,10 +33,10 @@ social:
 email: ''
 
 user_groups:
-  - Lab Member
+  - Lab Alumni
 ---
 <div style="text-align: justify; line-height: 1.6; font-size: 1.1rem;">
-Sevara Kazimova is an undergraduate student in the Molecular Biosciences program through the Duke Kunshan University–Duke University Dual Degree Program, specializing in Cell and Molecular Biology. She joined the Diao Laboratory in Fall 2026 as a visiting undergraduate research assistant.
+Sevara Kazimova is an undergraduate student in the Molecular Biosciences program through the Duke Kunshan University–Duke University Dual Degree Program, specializing in Cell and Molecular Biology. She conducted an independent research study in the Diao Lab from June through December 2026.
 <br>
 <br>
 With over four years of research experience across multiple countries, she has developed deep technical expertise in stem cell biology, molecular characterization, and experimental design. She contributed to establishing her country's first stem cell bank, developing standardized protocols for collection, storage, and characterization. Her research interests include stem cell biology, regenerative medicine, and translational biomedical research. She is currently deepening her clinical understanding through hospital shadowing, integrating molecular mechanistic knowledge with patient-level disease biology. Sevara is committed to pursuing an MD/PhD to become a physician-scientist bridging basic discovery and clinical practice.
