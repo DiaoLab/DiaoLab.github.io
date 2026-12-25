@@ -1,5 +1,4 @@
 <div class="wrap section news">
- {{ $posts := (where site.RegularPages "Section" "post").ByDate.Reverse }}
  <section class="coverage" aria-labelledby="duke-news">
   <h2 class="eyebrow" id="duke-news">Published news and coverage</h2>
   <div class="stories">
@@ -16,21 +15,10 @@
    {{ end }}
   </div>
  </section>
- <h2>Lab news</h2>
- <div class="stories">
- {{ range $posts }}
-  {{ if in .RelPermalink "ncb-paper" }}{{ continue }}{{ end }}
-  <article><a href="{{ .RelPermalink }}">
-   {{ if .Params.portrait }}{{ with site.GetPage .Params.portrait }}{{ with .Resources.GetMatch "avatar*" }}{{ $cover := .Fill "960x526 Smart webp q86" }}<img width="{{ $cover.Width }}" height="{{ $cover.Height }}" src="{{ $cover.RelPermalink }}" alt="">{{ end }}{{ end }}
-   {{ else }}{{ with .Resources.GetMatch "featured*" }}{{ $cover := .Fit "960x740 webp q86" }}<img width="{{ $cover.Width }}" height="{{ $cover.Height }}" src="{{ $cover.RelPermalink }}" alt="">{{ end }}{{ end }}
-   {{ partial "diao/news-date.html" . }}
-   <h2>{{ .Title }}</h2></a><p>{{ .Summary | plainify }}</p></article>
- {{ end }}
- </div>
- <h2>News archive</h2>
+ <h2 id="lab-news">Lab news</h2>
  {{ $entries := partialCached "diao/archive.html" . }}
  {{ range uniq (apply $entries "index" "." "year") }}
-  <details id="archive-{{ . }}"{{ if ge . "2024" }} open{{ end }}><summary>{{ . }}</summary>
+  <details id="archive-{{ . }}" open><summary>{{ . }}</summary>
   {{ range where $entries "year" . }}
    {{ if .title }}
     <article class="newsitem announcement" id="{{ .id }}" aria-labelledby="title-{{ .id }}">
