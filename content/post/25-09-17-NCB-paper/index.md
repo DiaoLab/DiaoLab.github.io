@@ -9,6 +9,6 @@ image:
 
 <!--more-->
 
-This study focuses on transposable elements — mobile pieces of DNA that originated from ancient viruses and now make up nearly half of the human genome. Long considered by scientists to be genetic parasites or “junk DNA” with no purpose, these elements are now shown to be key players in how cells respond to physical forces in their environment. 
+Tongyu Sun and colleagues identified transposable elements that help human embryonic stem cells sense mechanical signals and regulate gene expression during cell fate changes.
 
-These findings open doors to potential breakthroughs in regenerative medicine and cancer treatment. 
+[Read the Duke School of Medicine story](https://medschool.duke.edu/news/junk-dna-found-sense-its-environment-may-hold-key-disease-treatment) · [Read the *Nature Cell Biology* paper](/publication/#paper-40962935).
