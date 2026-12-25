@@ -5,7 +5,8 @@
     "url": "https://medschool.duke.edu/news/new-mission-cancer-therapy-repairing-muscle-duchenne-muscular-dystrophy",
     "summary": "Hamayl Afzal and colleagues showed that CAR T cells improved muscle repair and function in mouse models of Duchenne muscular dystrophy.",
     "journal": "Cell Stem Cell",
-    "pmid": "42956744"
+    "pmid": "42956744",
+    "source": "Duke School of Medicine"
   },
   {
     "date": "2023-06-29",
@@ -13,6 +14,42 @@
     "url": "https://medschool.duke.edu/news/muscle-stem-cells-should-i-stay-or-should-i-go",
     "summary": "Arinze Okafor and Xin Lin identified a marker that distinguishes muscle stem cells that renew themselves from those that go on to repair injured muscle.",
     "journal": "Journal of Cell Biology",
-    "pmid": "37382627"
+    "pmid": "37382627",
+    "source": "Duke School of Medicine"
+  },
+  {
+    "date": "2026-05-15",
+    "id": "nci-schicar-grant",
+    "source": "Duke Department of Pathology",
+    "headline": "NCI grant supports single-cell cancer technology",
+    "url": "https://pathology.duke.edu/news/nci-grant-duke-scientists-single-cell-cancer-technology",
+    "summary": "Yarui Diao, Ming Chen, and Anoop Patel received a three-year, $1.2 million NCI R33 award to advance scHiCAR for studying cancer initiation, metastasis, and recurrence.",
+    "journal": "Nature Biotechnology",
+    "pmid": "41714417"
+  },
+  {
+    "date": "2026-04-21",
+    "id": "ashley-heart-healing",
+    "source": "Duke School of Medicine",
+    "headline": "A student-led push to rethink heart healing",
+    "url": "https://medschool.duke.edu/news/student-led-push-rethink-heart-healing",
+    "summary": "MD–PhD student Ashley Williams received an American Heart Association predoctoral fellowship for collaborative research with the Karra and Diao labs on human cardiomyocyte proliferation and heart regeneration."
+  },
+  {
+    "date": "2025-09-23",
+    "source": "Duke School of Medicine",
+    "headline": "“Junk DNA” found to sense its environment",
+    "url": "https://medschool.duke.edu/news/junk-dna-found-sense-its-environment-may-hold-key-disease-treatment",
+    "summary": "Congratulations to Tongyu Sun and colleagues! Their Nature Cell Biology study revealed how transposable elements act as regulatory sensors of mechanical cues to help guide human embryonic stem cell fate.",
+    "journal": "Nature Cell Biology",
+    "pmid": "40962935"
+  },
+  {
+    "date": "2020-09-01",
+    "id": "nhgri-genomic-innovator",
+    "source": "National Human Genome Research Institute",
+    "headline": "NHGRI announces 2020 Genomic Innovator Awards",
+    "url": "https://www.genome.gov/news/news-release/NHGRI-announces-2020-genomic-innovator-awards",
+    "summary": "Yarui Diao was among the 12 early-career investigators recognized for innovative genomics research, supporting the lab’s studies of regulatory DNA and RNA."
   }
 ]
