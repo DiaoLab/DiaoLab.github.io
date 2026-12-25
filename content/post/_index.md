@@ -33,6 +33,10 @@ sections:
         ### Hamayl Afzal’s study appears in Cell Stem Cell {#afzal-cell-stem-cell}
         Congratulations to Hamayl Afzal and the team! Their [*Cell Stem Cell* study](/publication/#paper-42956744) showed that CAR T cells improved muscle regeneration and function in mouse models of Duchenne muscular dystrophy.
 
+        **June 2026**
+        ### Celebrating Dr. Hamayl Afzal! {#hamayl-afzal-graduation}
+        Congratulations to Hamayl on completing her PhD in 3 years and 10 months! Her doctoral work led to a first-author paper in *Cell Stem Cell*. [Read more](/post/hamayl-afzal-phd/).
+
         **May 20, 2026**
         ### A guide to scHiCAR in Nature Reviews Genetics {#schicar-nature-reviews-genetics}
         Congratulations to Yueyuan Xu and Xiaolin Wei on their [article](/publication/#paper-42162321) explaining how scHiCAR connects gene activity to the way DNA is packaged and folded inside a cell.
@@ -52,6 +56,10 @@ sections:
         **August 6, 2025**
         ### A clue to fat accumulation in ischemic muscle {#muscle-jvs-vascular-science}
         Congratulations to Qunsheng Dai and the team on our joint study with the Southerland lab in [*JVS–Vascular Science*](/publication/#paper-40977753)! The team identified a group of cells associated with fat accumulation in the muscles of patients with chronic limb-threatening ischemia.
+
+        **January 15, 2025**
+        ### Celebrating Dr. Arinze Okafor! {#arinze-okafor-graduation}
+        Congratulations to Arinze on earning his PhD in Duke’s Department of Cell Biology! [Read more](/post/25-01-15-arinze_got_phd/).
 
         **2025**
         ### Celebrating our 2025 collaborations {#collaborations-2025}
