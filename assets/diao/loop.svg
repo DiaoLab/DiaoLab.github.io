@@ -1,0 +1,72 @@
+{{- $ink := eq . "ink" -}}
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1072" height="592" viewBox="0 0 536 296" role="img" aria-labelledby="title desc">
+<title id="title">Enhancer–promoter contact</title>
+<desc id="desc">One continuous stretch of chromatin loops out between an enhancer and a promoter. Trans-acting factors bring the two sites together. An arrow marks the direction of transcription.</desc>
+<defs>
+  <!-- One open path. No chord connects the two arms across the contact. -->
+  <path id="fiber" d="M14 195 C69 174 119 214 195 208 C220 206 250 209 250 181 C250 157 164 145 164 90 C164 8 372 8 372 90 C372 145 286 157 286 181 C286 207 309 208 340 208 C419 208 449 180 522 197"/>
+  <path id="enhancer" d="M195 208 C220 206 250 209 250 181"/>
+  <path id="promoter" d="M286 181 C286 207 309 208 340 208"/>
+  {{- if not $ink }}
+  <!-- DNA wrapping around each histone core along the flanks and distal arc. -->
+  <g id="nucleosome">
+    <path d="M-22 0 C-20 -7 -12 -14 -3 -14 C10 -14 18 -9 18 -3" fill="none" stroke="#2b527e" stroke-width="4.6"/>
+    <ellipse rx="18" ry="14" fill="#cfdef1" stroke="#6386b2" stroke-width="1.6"/>
+    <path d="M-18 -3 C-16 10 16 10 18 -3 M-17 6 C-13 16 13 16 17 6" fill="none" stroke="white" stroke-width="7.2"/>
+    <path d="M-18 -3 C-16 10 16 10 18 -3 M-17 6 C-13 16 13 16 17 6 Q20 2 22 0" fill="none" stroke="#2b527e" stroke-width="4.4"/>
+  </g>
+  {{- else }}
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="4.5" height="4.5" patternTransform="rotate(34)">
+    <path d="M0 0V5" stroke="#142f69" stroke-width="1.5"/>
+  </pattern>
+  {{- end }}
+</defs>
+<rect width="536" height="296" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  {{ if $ink }}
+  <use xlink:href="#fiber" stroke="#122e6b" stroke-width="7.8"/>
+  <use xlink:href="#fiber" stroke="white" stroke-width="4.5"/>
+  <use xlink:href="#fiber" stroke="#122e6b" stroke-width="1.3" stroke-dasharray="17 6 12 2 36 3"/>
+  <use xlink:href="#fiber" stroke="#122e6b" stroke-width=".65" transform="translate(.9 -1.6)"/>
+  <use xlink:href="#enhancer" stroke="#d33b27" stroke-width="9"/>
+  <use xlink:href="#promoter" stroke="#d33b27" stroke-width="9"/>
+  <g stroke="white" stroke-width=".95" opacity=".8" stroke-dasharray="14 2 30 5">
+    <use xlink:href="#enhancer" transform="translate(-1 -1)"/>
+    <use xlink:href="#promoter" transform="translate(1 -1)"/>
+  </g>
+  {{ else }}
+  <use xlink:href="#fiber" stroke="#2b527e" stroke-width="5"/>
+  <use xlink:href="#enhancer" stroke="#d95038" stroke-width="11"/>
+  <use xlink:href="#promoter" stroke="#1261ae" stroke-width="11"/>
+  <use xlink:href="#nucleosome" transform="translate(55 189) rotate(5)"/>
+  <use xlink:href="#nucleosome" transform="translate(126 200) rotate(12)"/>
+  <use xlink:href="#nucleosome" transform="translate(168 71) rotate(-58)"/>
+  <use xlink:href="#nucleosome" transform="translate(268 28.5)"/>
+  <use xlink:href="#nucleosome" transform="translate(368 71) rotate(58)"/>
+  <use xlink:href="#nucleosome" transform="translate(404 202) rotate(-11)"/>
+  <use xlink:href="#nucleosome" transform="translate(477 192) rotate(-4)"/>
+  {{ end }}
+  <!-- Asymmetric, interlocking regulatory proteins at the E–P contact. -->
+  <g stroke="{{ if $ink }}#102e69{{ else }}#18615f{{ end }}" stroke-width="2.2">
+    <path d="M249 182 Q236 176 241 165 Q243 161 249 160 Q250 150 260 153 Q270 154 271 163 L270 179 L258 189Z" fill="{{ if $ink }}#fff{{ else }}#b3ddce{{ end }}"/>
+    <path d="M266 172 Q264 165 271 159 Q278 154 283 163 Q297 160 296 172 Q295 180 285 181 L275 192 L264 184Z" fill="{{ if $ink }}url(#hatch){{ else }}#7bc1b5{{ end }}"/>
+    <path d="M248 184 Q252 175 262 178 Q267 171 275 179 Q283 178 286 184 Q288 194 278 195 Q277 204 266 201 Q258 203 255 195 Q244 195 248 184Z" fill="{{ if $ink }}#ecf1fb{{ else }}#40968e{{ end }}"/>
+  </g>
+  <g stroke="#193965" stroke-width="3.1">
+    <path d="M337 196 V169 H388"/>
+    <path d="M379 162 L389 169 L379 176"/>
+  </g>
+  <path d="M214 218 L203 235 H165 V247 M315 218 L326 235 H371 V247" stroke="#70839e" stroke-width="1.7"/>
+  {{- if not $ink }}
+  <path d="M112 140 L143 170 H234" stroke="#58768a" stroke-width="1.8"/>
+  {{- end }}
+</g>
+<g fill="#112c56" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="500">
+  {{- if not $ink }}
+  <text x="268" y="88">Chromatin</text><text x="268" y="114">loop</text>
+  <text x="79" y="104">Trans-acting</text><text x="79" y="130">factors</text>
+  {{- end }}
+  <text x="165" y="274">Enhancer</text>
+  <text x="371" y="274">Promoter</text>
+</g>
+</svg>
