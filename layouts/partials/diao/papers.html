@@ -24,7 +24,6 @@
     {{ $day := int (replaceRE "^0" "" (index $date 3) | default "0") }}
     {{ $dateKey = printf "%s%02d%02d" $year $month $day }}
    {{ end }}
-   {{ if and (eq $category "collaboration") (lt (int $dateKey) 20180000) }}{{ continue }}{{ end }}
    {{ $details := trim (index (split (index (split (index (split $tail "PMID:") 0) "PMCID:") 0) "Available from:") 0) " .;" }}
    {{ $note := "" }}
    {{ if in $tail "**" }}{{ $note = replaceRE "^.*?\\*\\*" "**" $tail | markdownify | plainify | htmlUnescape }}{{ end }}
