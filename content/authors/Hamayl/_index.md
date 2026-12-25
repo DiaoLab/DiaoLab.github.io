@@ -17,7 +17,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoctoral Associate
+role: CMB PhD student (2023–2026), Postdoctoral Associate (2026–present)
 
 # Organizations/Affiliations
 organizations:
