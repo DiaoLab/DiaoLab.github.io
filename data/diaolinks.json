@@ -203,5 +203,58 @@
     "pmid": "31272828",
     "pmcid": "PMC7200071",
     "doi": "10.1016/j.neuron.2019.05.047"
+  },
+  "Single cell analysis of Idh mutant growth plates identifies cell populations responsible for longitudinal bone growth and enchondroma formation": {
+    "pmid": "39482341",
+    "pmcid": "PMC11527983",
+    "doi": "10.1038/s41598-024-76539-y"
+  },
+  "Circular ecDNA promotes accessible chromatin and high oncogene expression": {
+    "pmid": "31748743",
+    "pmcid": "PMC7094777",
+    "doi": "10.1038/s41586-019-1763-5"
+  },
+  "Transcription Factor-Directed Re-wiring of Chromatin Architecture for Somatic Cell Nuclear Reprogramming toward trans-Differentiation": {
+    "pmid": "31519520",
+    "pmcid": "PMC6842445",
+    "doi": "10.1016/j.molcel.2019.07.036"
+  },
+  "NAD metabolic dependency in cancer is shaped by gene amplification and enhancer remodelling": {
+    "pmid": "31019297",
+    "pmcid": "PMC7138021",
+    "doi": "10.1038/s41586-019-1150-2"
+  },
+  "RAP2 mediates mechanoresponses of the Hippo pathway": {
+    "pmid": "30135582",
+    "pmcid": "PMC6128698",
+    "doi": "10.1038/s41586-018-0444-0"
+  },
+  "STAT3 Regulates Self-Renewal of Adult Muscle Satellite Cells during Injury-Induced Muscle Regeneration": {
+    "pmid": "27524611",
+    "doi": "10.1016/j.celrep.2016.07.041"
+  },
+  "Role of miR-211 in Neuronal Differentiation and Viability: Implications to Pathogenesis of Alzheimer's Disease": {
+    "pmid": "27458373",
+    "pmcid": "PMC4937029",
+    "doi": "10.3389/fnagi.2016.00166"
+  },
+  "MicroRNAs 99b-5p/100-5p Regulated by Endoplasmic Reticulum Stress are Involved in Abeta-Induced Pathologies": {
+    "pmid": "26635599",
+    "pmcid": "PMC4649061",
+    "doi": "10.3389/fnagi.2015.00210"
+  },
+  "Plasma microRNA-586 is a new biomarker for acute graft-versus-host disease": {
+    "pmid": "26051902",
+    "doi": "10.1007/s00277-015-2414-z"
+  },
+  "Chromatin architecture reorganization during stem cell differentiation": {
+    "pmid": "25693564",
+    "pmcid": "PMC4515363",
+    "doi": "10.1038/nature14222"
+  },
+  "Genome-wide analysis of miRNA signature in the APPswe/PS1ΔE9 mouse model of alzheimer's disease": {
+    "pmid": "25148207",
+    "pmcid": "PMC4141691",
+    "doi": "10.1371/journal.pone.0101725"
   }
 }
