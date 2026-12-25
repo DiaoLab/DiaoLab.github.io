@@ -24,6 +24,8 @@
     {{ $day := int (replaceRE "^0" "" (index $date 3) | default "0") }}
     {{ $dateKey = printf "%s%02d%02d" $year $month $day }}
    {{ end }}
+   {{ $group := $category }}
+   {{ if and (eq $category "collaboration") (lt (int $dateKey) 20180900) }}{{ $group = "earlier" }}{{ end }}
    {{ $details := trim (index (split (index (split (index (split $tail "PMID:") 0) "PMCID:") 0) "Available from:") 0) " .;" }}
    {{ $note := "" }}
    {{ if in $tail "**" }}{{ $note = replaceRE "^.*?\\*\\*" "**" $tail | markdownify | plainify | htmlUnescape }}{{ end }}
@@ -37,7 +39,7 @@
    {{ if $details }}{{ $citation = printf "%s %s." $citation $details }}{{ end }}
    {{ if $pmid }}{{ $citation = printf "%s PMID: %s." $citation $pmid }}{{ end }}
    {{ if $pmc }}{{ $citation = printf "%s PMCID: %s." $citation $pmc }}{{ end }}
-   {{ $papers = $papers | append (dict "id" $id "title" $title "category" $category "dateKey" $dateKey "authors" $authors "journal" $journal "year" $year "details" $details "note" $note "pmid" $pmid "pmc" $pmc "doi" $links.doi "url" $url "citation" $citation) }}
+   {{ $papers = $papers | append (dict "id" $id "title" $title "category" $group "dateKey" $dateKey "authors" $authors "journal" $journal "year" $year "details" $details "note" $note "pmid" $pmid "pmc" $pmc "doi" $links.doi "url" $url "citation" $citation) }}
   {{ else }}
    {{ $raw := $line | markdownify | plainify | htmlUnescape }}
    {{ $papers = $papers | append (dict "id" (printf "entry-%d" (len $papers)) "title" $raw "category" $category "dateKey" "00000000" "year" "Other" "citation" $raw) }}
