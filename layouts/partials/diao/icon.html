@@ -1,0 +1,8 @@
+<svg class="svg-{{ . }}" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+{{- if eq . "search" -}}<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>
+{{- else if eq . "menu" -}}<path d="M2 5h20M2 12h20M2 19h20"/>
+{{- else if eq . "close" -}}<path d="m5 5 14 14M19 5 5 19"/>
+{{- else if eq . "email" -}}<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/>
+{{- else if eq . "copy" -}}<rect x="8" y="8" width="13" height="14" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/>
+{{- else if eq . "zoom" -}}<circle cx="10" cy="10" r="7.5"/><path d="m16 16 5.5 5.5M6.5 10h7M10 6.5v7"/>
+{{- end -}}</svg>

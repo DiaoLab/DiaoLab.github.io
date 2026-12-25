@@ -1,0 +1,37 @@
+{{- $mode := getenv "HUGO_DIAO_FIGURES" | default "diagram" -}}
+{{- $compare := eq $mode "compare" -}}
+{{- range $style := slice "ink" "diagram" -}}
+{{- if or $compare (eq $mode $style) }}
+{{- $ink := eq $style "ink" -}}
+{{- $loop := resources.Get "diao/loop.svg" | resources.ExecuteAsTemplate (printf "diao/chromatin-%s.svg" $style) $style -}}
+<div class="research-plate{{ if $compare }} compare{{ end }}" id="{{ $style }}">
+ {{ if $compare }}<nav class="plate-options" aria-label="Illustration style">
+  <a href="#diagram"{{ if not $ink }} aria-current="true"{{ end }}>Labeled diagram</a>
+  <a href="#ink"{{ if $ink }} aria-current="true"{{ end }}>Ink illustration</a>
+ </nav>{{ end }}
+ <div class="plate-pair">
+  <figure aria-labelledby="{{ $style }}-inside">
+   <h3 id="{{ $style }}-inside">Inside the cell</h3>
+   <a href="{{ $loop.RelPermalink }}" aria-label="Enlarge the chromatin loop">
+    <img src="{{ $loop.RelPermalink }}" width="1072" height="592" alt="Trans-acting factors bring an enhancer and a promoter together at the base of a chromatin loop.">
+   </a>
+   <figcaption>Transcription factors (TFs), chromatin remodelers, and other trans-acting factors work with noncoding cis-regulatory elements such as enhancers, silencers, and insulators. Together, they precisely control when and where genes are expressed, shaping cell fate.</figcaption>
+  </figure>
+  <figure aria-labelledby="{{ $style }}-outside">
+   <h3 id="{{ $style }}-outside">Outside the cell</h3>
+   {{ if $ink }}
+    {{ $niche := (resources.Get "diao/muscle-ink.png").Process "webp q94" }}
+    <a href="{{ $niche.RelPermalink }}" aria-label="Enlarge the muscle stem cell niche">
+     <img src="{{ $niche.RelPermalink }}" width="{{ $niche.Width }}" height="{{ $niche.Height }}" alt="A muscle stem cell rests on a muscle fiber near an immune cell and a stromal cell.">
+    </a>
+   {{ else }}
+    <a href="/diao/muscle-niche.svg" aria-label="Enlarge the muscle stem cell niche">
+     <img src="/diao/muscle-niche.svg" width="1072" height="592" alt="Immune and stromal cells release biochemical signals near a muscle stem cell. Opposing arrows show tension along the muscle fiber.">
+    </a>
+   {{ end }}
+   <figcaption>Biochemical and biomechanical cues from the tissue microenvironment help guide stem cell fate in development, regeneration, and degenerative diseases. In skeletal muscle, these cues include signals from immune and stromal cells{{ if not $ink }} (dots){{ end }} and tension in muscle fibers{{ if not $ink }} (arrows){{ end }}.</figcaption>
+  </figure>
+ </div>
+</div>
+{{- end -}}
+{{- end -}}

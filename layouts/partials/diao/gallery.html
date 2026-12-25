@@ -1,0 +1,12 @@
+{{ $labels := slice "Diao Lab group" "The lab celebrating Arinze Okafor’s PhD" "Lab members together" "Diao Lab gathering" }}
+<div class="gallery" role="region" aria-label="Lab photos">
+ <div class="pictures">
+ {{ range $i, $n := slice 4 3 2 1 }}
+   {{ $original := resources.Get (printf "media/lab%d.jpg" $n) }}
+   {{ $full := $original.Fit "1480x1200 webp q86" }}
+   {{ $small := $original.Fit "760x640 webp q83" }}
+   <img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $full.RelPermalink }} {{ $full.Width }}w" sizes="(max-width: 750px) 95vw, 600px" alt="{{ index $labels $i }}" width="{{ $small.Width }}" height="{{ $small.Height }}" {{ if $i }}loading="lazy" hidden{{ end }}>
+ {{ end }}
+ </div>
+ <div class="dots js-only">{{ range $i, $label := $labels }}<button aria-label="Lab photo {{ add 1 $i }} of 4" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}"></button>{{ end }}</div>
+</div>

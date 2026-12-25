@@ -1,0 +1,25 @@
+<div class="wrap section people">
+ <div class="heading"><h2>Lab members</h2><a class="textlink" href="#alumni">Lab alumni</a></div>
+ <div class="members" id="members">
+  {{ range (where (where site.Pages "Section" "authors") "Params.user_groups" "intersect" (slice "Lab Member")).ByWeight }}
+  <article class="person">
+   <a href="{{ .RelPermalink }}">
+    {{ with .Resources.GetMatch "avatar*" }}{{ $head := .Fill "500x500 Smart webp q86" }}
+     <img width="500" height="500" src="{{ $head.RelPermalink }}" alt="" loading="lazy">
+    {{ end }}
+    <h3>{{ .Title }}</h3>
+   </a>
+   <p>{{ .Params.role }}</p>
+   {{ range .Params.social }}{{ if eq .icon "envelope" }}<a class="email" href="{{ .link }}" aria-label="Email {{ strings.TrimPrefix "mailto:" .link }}">{{ partial "diao/icon" "email" }}Email</a>{{ end }}{{ end }}
+  </article>
+  {{ end }}
+ </div>
+ <section id="alumni" class="section">
+ <div class="heading"><h2>Lab alumni</h2><a class="textlink" href="#members">Current members</a></div>
+ <table><thead><tr><th>Name</th><th>Lab position</th><th>Years</th><th>Current position or affiliation</th></tr></thead><tbody>
+ {{ range partialCached "diao/alumni.html" . }}
+  <tr><th scope="row">{{ .name }}</th><td>{{ .role }}</td><td>{{ .years }}</td><td>{{ .current }}</td></tr>
+ {{ end }}
+ </tbody></table>
+ </section>
+</div>

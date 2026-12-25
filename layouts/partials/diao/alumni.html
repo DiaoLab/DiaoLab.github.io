@@ -1,0 +1,14 @@
+{{/* Use the directory's alumni list for both the table and site search. */}}
+{{ $rows := slice }}
+{{ $table := (index (site.GetPage "/people").Params.sections 1).content.text }}
+{{ range after 2 (split (trim $table " \r\n") "\n") }}
+ {{ $fields := split (trim . " |\t\r") "|" }}
+ {{ if ge (len $fields) 4 }}
+  {{ $name := replace (trim (index $fields 0) " \t") "&nbsp;" " " }}
+  {{ $role := replace (trim (index $fields 1) " \t") "&nbsp;" " " }}
+  {{ $years := replace (trim (index $fields 2) " \t") "-" "–" }}
+  {{ $current := trim (index $fields 3) " \t" }}
+  {{ $rows = $rows | append (dict "name" $name "role" $role "years" $years "current" $current) }}
+ {{ end }}
+{{ end }}
+{{ return $rows }}
