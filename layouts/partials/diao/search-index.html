@@ -7,6 +7,7 @@
  (dict "label" "News" "name" "Lab news" "path" "/post/" "keywords" "stories archive")
 }}
 {{ $entries = $entries | append (dict "label" "Research" "name" "Our approach" "path" "/research/#our-approach" "keywords" (partial "diao/approach.html" . | plainify | htmlUnescape)) }}
+{{ $entries = $entries | append (dict "label" "Research" "name" "Our training philosophy" "path" "/research/#training-philosophy" "keywords" (partial "diao/training.html" . | plainify | htmlUnescape)) }}
 {{ $alumni := partialCached "diao/alumni.html" . }}
 {{ $alumniTerms := slice }}
 {{ range $alumni }}
