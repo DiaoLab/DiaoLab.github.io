@@ -18,10 +18,11 @@
  {{ $entries = $entries | append (dict "label" .Params.role "name" .Title "path" .RelPermalink "keywords" (printf "%s %s" .Params.role .Plain)) }}
 {{ end }}{{ end }}
 {{ range where site.RegularPages "Section" "post" }}
+ {{ if in .RelPermalink "ncb-paper" }}{{ continue }}{{ end }}
  {{ $entries = $entries | append (dict "label" "News" "name" .Title "path" .RelPermalink "keywords" .Plain) }}
 {{ end }}
 {{ range site.Data.diaocoverage }}
- {{ $entries = $entries | append (dict "label" "Duke School of Medicine news" "name" .headline "path" (printf "/post/#news-%s" .pmid) "keywords" (printf "%s %s %s" .summary .journal .date)) }}
+ {{ $entries = $entries | append (dict "label" (.source | default "Duke School of Medicine") "name" .headline "path" (printf "/post/#news-%s" (.id | default .pmid)) "keywords" (printf "%s %s %s" .summary (.journal | default "") .date)) }}
 {{ end }}
 {{ range partialCached "diao/archive.html" . }}
  {{ if .title }}

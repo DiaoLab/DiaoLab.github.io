@@ -1,36 +1,28 @@
 <div class="wrap section news">
  {{ $posts := (where site.RegularPages "Section" "post").ByDate.Reverse }}
- {{ range where $posts "Params.milestone_month" "!=" nil }}
- <article class="milestone">
-  {{ if .Params.portrait }}{{ partial "diao/news-portrait.html" . }}{{ end }}
-  <div>
-   {{ partial "diao/news-date.html" . }}
-   <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-   {{ .Summary }}
-   <a class="textlink" href="{{ .RelPermalink }}">Read about {{ .Params.first_name }}’s PhD</a>
-  </div>
- </article>
- {{ end }}
  <section class="coverage" aria-labelledby="duke-news">
-  <h2 class="eyebrow" id="duke-news">Duke School of Medicine news</h2>
+  <h2 class="eyebrow" id="duke-news">Published news and coverage</h2>
   <div class="stories">
    {{ range sort site.Data.diaocoverage "date" "desc" }}
-    <article id="news-{{ .pmid }}">
-     <time datetime="{{ .date }}">{{ time.Format "January 2, 2006" .date }}</time>
+    <article id="news-{{ .id | default .pmid }}">
+     <time datetime="{{ .date }}">{{ time.Format "January 2, 2006" .date }} · {{ .source | default "Duke School of Medicine" }}</time>
      <h3><a href="{{ .url }}">{{ .headline }}</a></h3>
      <p>{{ .summary }}</p>
      <div class="refs">
-      <a href="{{ .url }}" aria-label="Read the Duke story about the {{ .journal }} study">Read the story <span aria-hidden="true">↗</span></a>
-      <a href="/publication/#paper-{{ .pmid }}">View <em>{{ .journal }}</em> paper</a>
+      <a href="{{ .url }}" aria-label="Read {{ .headline }} at {{ .source | default "Duke School of Medicine" }}">Read the story <span aria-hidden="true">↗</span></a>
+      {{ if and .pmid .journal }}<a href="/publication/#paper-{{ .pmid }}">View <em>{{ .journal }}</em> paper</a>{{ end }}
      </div>
     </article>
    {{ end }}
   </div>
  </section>
+ <h2>Lab news</h2>
  <div class="stories">
- {{ range where $posts "Params.milestone_month" nil }}
-  <article {{ if in .RelPermalink "ncb-paper" }}class="paper-cover"{{ end }}><a href="{{ .RelPermalink }}">
-   {{ with .Resources.GetMatch "featured*" }}{{ $cover := .Fit "960x740 webp q86" }}<img width="{{ $cover.Width }}" height="{{ $cover.Height }}" src="{{ $cover.RelPermalink }}" alt="">{{ end }}
+ {{ range $posts }}
+  {{ if in .RelPermalink "ncb-paper" }}{{ continue }}{{ end }}
+  <article><a href="{{ .RelPermalink }}">
+   {{ if .Params.portrait }}{{ with site.GetPage .Params.portrait }}{{ with .Resources.GetMatch "avatar*" }}{{ $cover := .Fill "960x526 Smart webp q86" }}<img width="{{ $cover.Width }}" height="{{ $cover.Height }}" src="{{ $cover.RelPermalink }}" alt="">{{ end }}{{ end }}
+   {{ else }}{{ with .Resources.GetMatch "featured*" }}{{ $cover := .Fit "960x740 webp q86" }}<img width="{{ $cover.Width }}" height="{{ $cover.Height }}" src="{{ $cover.RelPermalink }}" alt="">{{ end }}{{ end }}
    {{ partial "diao/news-date.html" . }}
    <h2>{{ .Title }}</h2></a><p>{{ .Summary | plainify }}</p></article>
  {{ end }}

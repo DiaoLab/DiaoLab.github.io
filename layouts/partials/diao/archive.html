@@ -10,6 +10,7 @@
   {{ $m := index . 0 }}
   {{ $entry = dict "year" $year "date" (index $m 1) "title" (index $m 2) "id" (index $m 3) "text" (index $m 4) }}
  {{ end }}
+ {{ if eq $entry.id "transposable-elements-nature-cell-biology" }}{{ continue }}{{ end }}
  {{ $archive = $archive | append $entry }}
 {{ end }}
 {{ return $archive }}
