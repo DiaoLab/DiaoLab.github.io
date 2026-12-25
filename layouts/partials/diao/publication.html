@@ -5,7 +5,7 @@
  <div class="filterbox">
   <div class="filters js-only" role="group" aria-label="Publication type">
    <button data-type="all" aria-pressed="true">All<span> ({{ len $papers }})</span></button>
-   {{ range $group := $groups }}
+   {{ range $group := slice "led" "collaboration" }}
     <button data-type="{{ $group }}" aria-pressed="false">{{ index $labels $group }}<span> ({{ len (where $papers "category" $group) }})</span></button>
    {{ end }}
   </div>
