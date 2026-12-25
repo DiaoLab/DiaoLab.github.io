@@ -7,7 +7,7 @@ sections:
 
   - block: markdown
     content:
-      title: <h1 style="font-size:2.5em; font-weight:bold;">Selected Publications</h1>
+      title: <h1 style="font-size:2.5em; font-weight:bold;">Publications</h1>
       text: |
         Complete List of Publication: https://www.ncbi.nlm.nih.gov/myncbi/yarui.diao.1/bibliography/public/
         
@@ -53,7 +53,7 @@ sections:
         
         **20.** Diao Y, Wang X, Wu Z. SOCS1, SOCS3, and PIAS1 promote myogenic differentiation by inhibiting the leukemia inhibitory factor-induced JAK1/STAT1/STAT3 pathway. **_Mol Cell Biol_**. 2009 Sep;29(18):5084–5093. PMCID: PMC2738280
         
-        ## **II. Selected publications to which we contributed as collaborators (2019——present):**
+        ## **II. Collaborations:**
 
         **1.** Shonai D, Kent J, Okafor A, Gao Y, Parameswaran P, Bustamante E, Ramani B, Diao Y, Kampmann M, Soderblom E, Soderling S. In vivo Proximity & Spatial Proteomics with CRISPR Screening Identify STXBP1 as a Protective Modifier of α-synuclein Toxicity in Dopamine Neurons. **_Cell Reports (accepted for publication)_**.
 
@@ -99,6 +99,28 @@ sections:
         
         **22.** Gao Y, Hisey E, Bradshaw TWA, Erata E, Brown WE, Courtland JL, Uezu A, Xiang Y, Diao Y, Soderling SH. Plug-and-Play Protein Modification Using Homology-Independent Universal Genome Engineering. **_Neuron_**. 2019 Aug 21;103(4):583–597.e8. PMCID: PMC7200071
         
+        **23.** Puviindran V, Shimada E, Huang Z, Ma X, Ban GI, Xiang Y, Zhang H, Ou J, Wei X, Nakagawa M, Martin J, Diao Y, Alman BA. Single cell analysis of Idh mutant growth plates identifies cell populations responsible for longitudinal bone growth and enchondroma formation. **_Sci Rep_**. 2024 Oct 31;14(1):26208. PMID: 39482341. PMCID: PMC11527983
+
+        **24.** Wu S, Turner KM, Nguyen N, Raviram R, Erb M, Santini J, Luebeck J, Rajkumar U, Diao Y, Li B, Zhang W, Jameson N, Corces MR, Granja JM, Chen X, Coruh C, Abnousi A, Houston J, Ye Z, Hu R, Yu M, Kim H, Law JA, Verhaak RGW, Hu M, Furnari FB, Chang HY, Ren B, Bafna V, Mischel PS. Circular ecDNA promotes accessible chromatin and high oncogene expression. **_Nature_**. 2019 Nov;575(7784):699-703. PMID: 31748743. PMCID: PMC7094777
+
+        **25.** Dall'Agnese A, Caputo L, Nicoletti C, di Iulio J, Schmitt A, Gatto S, Diao Y, Ye Z, Forcato M, Perera R, Bicciato S, Telenti A, Ren B, Puri PL. Transcription Factor-Directed Re-wiring of Chromatin Architecture for Somatic Cell Nuclear Reprogramming toward trans-Differentiation. **_Mol Cell_**. 2019 Nov 7;76(3):453-472.e8. PMID: 31519520. PMCID: PMC6842445
+
+        **26.** Chowdhry S, Zanca C, Rajkumar U, Koga T, Diao Y, Raviram R, Liu F, Turner K, Yang H, Brunk E, Bi J, Furnari F, Bafna V, Ren B, Mischel PS. NAD metabolic dependency in cancer is shaped by gene amplification and enhancer remodelling. **_Nature_**. 2019 May;569(7757):570-575. PMID: 31019297. PMCID: PMC7138021
+
+        **27.** Meng Z, Qiu Y, Lin KC, Kumar A, Placone JK, Fang C, Wang KC, Lu S, Pan M, Hong AW, Moroishi T, Luo M, Plouffe SW, Diao Y, Ye Z, Park HW, Wang X, Yu FX, Chien S, Wang CY, Ren B, Engler AJ, Guan KL. RAP2 mediates mechanoresponses of the Hippo pathway. **_Nature_**. 2018 Aug;560(7720):655-660. PMID: 30135582. PMCID: PMC6128698
+
+        **28.** Zhu H, Xiao F, Wang G, Wei X, Jiang L, Chen Y, Zhu L, Wang H, Diao Y, Wang H, Ip NY, Cheung TH, Wu Z. STAT3 Regulates Self-Renewal of Adult Muscle Satellite Cells during Injury-Induced Muscle Regeneration. **_Cell Rep_**. 2016 Aug 23;16(8):2102-2115. PMID: 27524611
+
+        **29.** Fan C, Wu Q, Ye X, Luo H, Yan D, Xiong Y, Zhu H, Diao Y, Zhang W, Wan J. Role of miR-211 in Neuronal Differentiation and Viability: Implications to Pathogenesis of Alzheimer's Disease. **_Front Aging Neurosci_**. 2016;8:166. PMID: 27458373. PMCID: PMC4937029
+
+        **30.** Ye X, Luo H, Chen Y, Wu Q, Xiong Y, Zhu J, Diao Y, Wu Z, Miao J, Wan J. MicroRNAs 99b-5p/100-5p Regulated by Endoplasmic Reticulum Stress are Involved in Abeta-Induced Pathologies. **_Front Aging Neurosci_**. 2015;7:210. PMID: 26635599. PMCID: PMC4649061
+
+        **31.** Wang Y, Zhao X, Ye X, Luo H, Zhao T, Diao Y, Zhang H, Lv M, Zhang W, Huang X, Wan J. Plasma microRNA-586 is a new biomarker for acute graft-versus-host disease. **_Ann Hematol_**. 2015 Sep;94(9):1505-14. PMID: 26051902
+
+        **32.** Dixon JR, Jung I, Selvaraj S, Shen Y, Antosiewicz-Bourget JE, Lee AY, Ye Z, Kim A, Rajagopal N, Xie W, Diao Y, Liang J, Zhao H, Lobanenkov VV, Ecker JR, Thomson JA, Ren B. Chromatin architecture reorganization during stem cell differentiation. **_Nature_**. 2015 Feb 19;518(7539):331-6. PMID: 25693564. PMCID: PMC4515363
+
+        **33.** Luo H, Wu Q, Ye X, Xiong Y, Zhu J, Xu J, Diao Y, Zhang D, Wang M, Qiu J, Miao J, Zhang W, Wan J. Genome-wide analysis of miRNA signature in the APPswe/PS1ΔE9 mouse model of alzheimer's disease. **_PLoS One_**. 2014;9(8):e101725. PMID: 25148207. PMCID: PMC4141691
+
         **(\* Co-first author; \# Co-corresponding author)**
 
 ---
