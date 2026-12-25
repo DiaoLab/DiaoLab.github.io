@@ -1,0 +1,10 @@
+{{- $room := "403" -}}
+{{- $building := "Sands Building" -}}
+{{- $street := "307 Research Drive" -}}
+{{- $campus := "Duke University Medical Center" -}}
+{{- $city := "Durham, NC 27710" -}}
+{{- $email := (index (site.GetPage "/contact").Params.sections 0).content.email -}}
+{{- $lines := slice (printf "%s %s" $room $building) $street $campus $city -}}
+{{- /* Direct visitors to the building entrance. The room number is part of the mailing address. */ -}}
+{{- $mapQuery := delimit (slice $building $street $campus $city) ", " -}}
+{{- return (dict "lines" $lines "mapQuery" $mapQuery "email" $email) -}}

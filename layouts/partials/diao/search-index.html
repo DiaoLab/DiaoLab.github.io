@@ -1,0 +1,34 @@
+{{ $location := partialCached "diao/location.html" . }}
+{{ $entries := slice
+ (dict "label" "Research" "name" "Regeneration genomics" "path" "/research/" "keywords" "research regenerative biology tissue microenvironment cell fate differentiate genes noncoding non-coding regulatory sequences tissue environment regeneration gene regulation stem cells 3D genome single-cell chromatin epigenetics muscle disease technologies niche reprogramming epigenetic marks chromatin-associated proteins RNAs transposable elements enhancers promoters silencers insulators trans-acting factors transcription factors TFs chromatin remodelers noncoding cis-regulatory elements biochemical cues biomechanical cues tension scHiCAR multiomics genetic risk variants functional genomics proteomics mechanical forces stromal immune")
+ (dict "label" "People" "name" "Lab members and alumni" "path" "/people/" "keywords" "team people students postdocs")
+ (dict "label" "Publications" "name" "Selected publications" "path" "/publication/" "keywords" "papers NCBI bibliography representative publications studies we led collaborations with other labs since 2018")
+ (dict "label" "Contact" "name" "Contact and join the lab" "path" "/contact/" "keywords" (printf "%s opportunities openings training email apply admissions rotation postdoc BME CV resume address lab location map %s %s yarui.diao@duke.edu" (partial "diao/join.html" . | plainify | htmlUnescape) (delimit $location.lines " ") $location.email))
+ (dict "label" "News" "name" "Lab news" "path" "/post/" "keywords" "stories archive")
+}}
+{{ $entries = $entries | append (dict "label" "Research" "name" "Our approach" "path" "/research/#our-approach" "keywords" (partial "diao/approach.html" . | plainify | htmlUnescape)) }}
+{{ $alumni := partialCached "diao/alumni.html" . }}
+{{ $alumniTerms := slice }}
+{{ range $alumni }}
+ {{ $alumniTerms = $alumniTerms | append (printf "%s %s %s %s" .name .role .years .current) }}
+{{ end }}
+{{ $entries = $entries | append (dict "label" "People" "name" "Lab alumni" "path" "/people/#alumni" "keywords" (delimit $alumniTerms " ")) }}
+{{ range where (where site.Pages "Section" "authors") "Params.user_groups" "intersect" (slice "Lab Member") }}{{ if .Params.role }}
+ {{ $entries = $entries | append (dict "label" .Params.role "name" .Title "path" .RelPermalink "keywords" (printf "%s %s" .Params.role .Plain)) }}
+{{ end }}{{ end }}
+{{ range where site.RegularPages "Section" "post" }}
+ {{ $entries = $entries | append (dict "label" "News" "name" .Title "path" .RelPermalink "keywords" .Plain) }}
+{{ end }}
+{{ range site.Data.diaocoverage }}
+ {{ $entries = $entries | append (dict "label" "Duke School of Medicine news" "name" .headline "path" (printf "/post/#news-%s" .pmid) "keywords" (printf "%s %s %s" .summary .journal .date)) }}
+{{ end }}
+{{ range partialCached "diao/archive.html" . }}
+ {{ if .title }}
+  {{ $entries = $entries | append (dict "label" (printf "Lab news · %s" .date) "name" .title "path" (printf "/post/#%s" .id) "keywords" (.text | markdownify | plainify | htmlUnescape)) }}
+ {{ end }}
+{{ end }}
+{{ range partialCached "diao/papers.html" . }}
+ {{ $entries = $entries | append (dict "label" (printf "%s · %s" .journal .year) "name" .title "path" (printf "/publication/#%s" .id) "keywords" (printf "%s %s" .citation (.doi | default ""))) }}
+{{ end }}
+{{ $index := resources.FromString "diao/find.json" (jsonify $entries) }}
+<meta name="search-source" content="{{ $index.RelPermalink }}">

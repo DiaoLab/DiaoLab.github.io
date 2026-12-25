@@ -1,0 +1,23 @@
+{{ $former := in .Params.user_groups "Lab Alumni" }}
+<div class="wrap section profile">
+ <div class="profile-photo">
+  {{ with .Resources.GetMatch "avatar*" }}{{ $head := .Fill "670x670 Smart webp q88" }}
+   <img width="670" height="670" src="{{ $head.RelPermalink }}" alt="{{ $.Title }}">
+  {{ end }}
+ </div>
+ <div>
+  <a class="eyebrow" href="/people/{{ if $former }}#alumni{{ end }}">{{ if $former }}Lab alumni{{ else }}Lab members{{ end }}</a>
+  <h1>{{ .Title }}</h1><p class="role">{{ .Params.role }}{{ range .Params.organizations }}{{ with .name }} · {{ . }}{{ end }}{{ end }}</p>
+  {{ with .Params.social }}<div class="contacts">
+   {{ range . }}<a class="textlink" href="{{ .link }}">{{ if eq .icon "envelope" }}{{ strings.TrimPrefix "mailto:" .link }}{{ else if eq .icon "google-scholar" }}Google Scholar{{ else if eq .icon "github" }}GitHub{{ else }}{{ .icon }}{{ end }}</a>{{ end }}
+  </div>{{ end }}
+  <div class="prose">{{ .Content | replaceRE "(?i)<div[^>]*>\\s*(<br[ /]*>\\s*)*" "<div>" | safeHTML }}</div>
+  {{ if $former }}
+   {{ range split (index (site.GetPage "/people").Params.sections 1).content.text "\n" }}
+    {{ $row := split (trim . " |\t\r") "|" }}
+    {{ if eq (replace (trim (index $row 0) " \t") "&nbsp;" " ") (index (split $.Title ",") 0) }}<p>{{ index $row 3 }}</p>{{ end }}
+   {{ end }}
+  {{ end }}
+  <p class="back"><a href="/people/{{ if $former }}#alumni{{ end }}" class="textlink">{{ if $former }}All alumni{{ else }}All lab members{{ end }}</a></p>
+ </div>
+</div>

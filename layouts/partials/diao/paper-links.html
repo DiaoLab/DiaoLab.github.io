@@ -1,0 +1,3 @@
+{{ with .pmid }}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/" title="PMID {{ . }}" aria-label="PubMed for {{ $.title }}">PubMed</a>{{ end }}
+{{ with .pmc }}<a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ . }}/" title="{{ . }}" aria-label="Full text in PubMed Central for {{ $.title }}">Full text</a>{{ end }}
+{{ with .doi }}<a href="https://doi.org/{{ . }}" title="DOI {{ . }}" aria-label="DOI for {{ $.title }}">DOI</a>{{ end }}

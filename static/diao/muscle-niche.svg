@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1072" height="592" viewBox="0 0 536 296" role="img" aria-labelledby="title desc">
+<title id="title">The muscle stem cell niche</title>
+<desc id="desc">Dots show biochemical signals from immune and stromal cells. Outward arrows show tension along the muscle fiber beneath the stem cell.</desc>
+<defs>
+ <pattern id="sarcomere" patternUnits="userSpaceOnUse" width="34" height="13">
+  <rect width="34" height="13" fill="#fce9e2"/>
+  <path d="M9 0H25V13H9Z" fill="#f6cfc4"/>
+  <path d="M1 0V13M17 0V13" stroke="#e4a694" stroke-width="1.6"/>
+  <path d="M0 12H34" stroke="#fff" stroke-width="1.2"/>
+ </pattern>
+ <linearGradient id="edge">
+  <stop offset="0" stop-color="white" stop-opacity="0"/>
+  <stop offset=".08" stop-color="white"/>
+  <stop offset=".92" stop-color="white"/>
+  <stop offset="1" stop-color="white" stop-opacity="0"/>
+ </linearGradient>
+ <mask id="fade"><rect width="536" height="296" fill="url(#edge)"/></mask>
+</defs>
+<rect width="536" height="296" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <!-- Striated fiber, satellite cell and the overlying basal lamina. -->
+ <g mask="url(#fade)">
+  <path d="M12 187H524V228H12Z" fill="url(#sarcomere)"/>
+  <path d="M12 187H524M12 228H524" stroke="#c17a66" stroke-width="2" fill="none"/>
+  <path d="M12 177H122 C192 177 198 132 267 132 C337 132 345 177 415 177 H524" fill="none" stroke="#9cafbf" stroke-width="3.2"/>
+ </g>
+ <path d="M133 184 C196 179 203 141 267 141 C332 141 340 179 402 184 Q266 186 133 184Z" fill="#afcdee" stroke="#235899" stroke-width="2.4"/>
+ <ellipse cx="267" cy="165" rx="37" ry="14" fill="#255891"/>
+ <!-- Immune cell with an indented nucleus -->
+ <path fill="#b4dcd1" stroke="#24776f" stroke-width="2.4" d="M87 68 C80 59 91 51 101 57 C106 44 116 46 122 53 C135 42 139 54 143 57 C150 58 152 51 161 57 C168 64 157 68 166 73 C182 76 177 88 168 90 C175 97 170 105 158 105 C157 117 147 119 140 113 Q127 126 118 115 C107 119 98 115 98 106 C87 111 79 101 85 94 C70 92 72 78 84 78 Q93 79 87 68Z"/>
+ <path fill="#287a74" d="M108 94 C92 79 110 61 130 66 C146 69 152 81 144 91 C139 97 131 95 130 88 C126 79 116 82 119 91 C123 102 113 101 108 94Z"/>
+ <g fill="#5eaa9d"><circle cx="144" cy="103" r="3"/><circle cx="97" cy="82" r="3"/><circle cx="130" cy="105" r="4"/><circle cx="152" cy="71" r="3"/></g>
+ <!-- Stromal cell in the interstitium -->
+ <path d="M302 111 Q325 100 349 88 Q371 78 378 54 Q380 72 395 65 Q414 59 434 65 Q461 69 507 47 Q477 68 462 74 Q449 79 459 85 L491 91 Q451 87 438 88 Q412 101 392 97 Q373 95 360 108 L338 128 Q355 105 355 101 Q353 94 302 111Z" fill="#f5ccb5" stroke="#bd5d3b" stroke-width="2.3"/>
+ <ellipse cx="406" cy="81" rx="24" ry="9.5" transform="rotate(-13 406 81)" fill="#b85431"/>
+ <g fill="#24776f"><circle cx="179" cy="103" r="4.3"/><circle cx="187" cy="120" r="3.8"/><circle cx="201" cy="111" r="3"/><circle cx="208" cy="129" r="3.6"/><circle cx="222" cy="121" r="3"/></g>
+ <g fill="#c95d39"><circle cx="317" cy="120" r="4.3"/><circle cx="342" cy="140" r="3.8"/><circle cx="325" cy="133" r="3.1"/><circle cx="299" cy="126" r="3.2"/></g>
+ <path d="M238 89 L218 111 M278 89 L293 115" fill="none" stroke="#58768a" stroke-width="1.8"/>
+ <g fill="none">
+  <path d="M177 208 H58 M70 199 L58 208 L70 217 M359 208 H478 M466 199 L478 208 L466 217" stroke="white" stroke-width="7"/>
+  <path d="M177 208 H58 M70 199 L58 208 L70 217 M359 208 H478 M466 199 L478 208 L466 217" stroke="#96462c" stroke-width="3.6"/>
+ </g>
+ <path d="M267 184V249" fill="none" stroke="white" stroke-width="5"/>
+ <path d="M267 184V249" fill="none" stroke="#435f81" stroke-width="1.7"/>
+</g>
+<g fill="#112c56" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="500">
+ <text x="126" y="31">Immune cell</text>
+ <text x="405" y="31">Stromal cell</text>
+ <text x="258" y="55">Biochemical</text>
+ <text x="258" y="80">cues</text>
+ <text x="267" y="274">Muscle stem cell</text>
+</g>
+</svg>

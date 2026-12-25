@@ -1,0 +1,49 @@
+{{ $papers := partialCached "diao/papers.html" . }}
+{{ $groups := slice "led" "collaboration" }}
+{{ $labels := dict "led" "Studies we led" "collaboration" "Collaborations since 2018" }}
+<section class="wrap publications">
+ <div class="filterbox">
+  <div class="filters js-only" role="group" aria-label="Publication type">
+   <button data-type="all" aria-pressed="true">All<span> ({{ len $papers }})</span></button>
+   {{ range $group := $groups }}
+    <button data-type="{{ $group }}" aria-pressed="false">{{ index $labels $group }}<span> ({{ len (where $papers "category" $group) }})</span></button>
+   {{ end }}
+  </div>
+  <a class="textlink" href="https://www.ncbi.nlm.nih.gov/myncbi/yarui.diao.1/bibliography/public/">Full NCBI bibliography</a>
+ </div>
+ <div class="tools js-only">
+  <label class="field">{{ partial "diao/icon" "search" }}<input id="paper-q" type="search" placeholder="Search by title, author, or journal" aria-label="Search publications" autocomplete="off"></label>
+  <label class="years"><select aria-label="Publication year" id="year"><option value="">All years</option>
+   {{ range sort (uniq (apply $papers "index" "." "year")) "value" "desc" }}<option>{{ . }}</option>{{ end }}
+  </select></label>
+ </div>
+ <div class="pubkey"><span id="num" role="status">{{ len $papers }} publications</span><span>* Co-first author &nbsp; # Co-corresponding author</span></div>
+ <div id="papers">
+ {{ range $group := $groups }}
+ <section class="paper-group" aria-labelledby="group-{{ $group }}">
+  <div class="group-heading">
+   <h2 id="group-{{ $group }}">{{ index $labels $group }}</h2>
+  </div>
+ {{ range sort (where $papers "category" $group) "dateKey" "desc" }}
+ <article id="{{ .id }}" data-category="{{ .category }}" data-year="{{ .year }}" data-reference="{{ .citation }}" class="paper">
+  <div class="paper-info"><span class="journal">{{ replace .journal " (accepted for publication)" "" }}</span><span class="pubyear">{{ .year }}</span></div>
+  <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+  {{ if .authors }}
+   {{ $list := split .authors ", " }}
+   <div class="authors">{{ if gt (len $list) 6 }}<span class="short">{{ index $list 0 }} et al. </span>{{ end }}<span class="full">{{ .authors }}</span>
+   {{ if gt (len $list) 6 }}<button class="byline js-only" aria-expanded="false">All {{ len $list }} authors</button>{{ end }}</div>
+  {{ end }}
+  {{ with .details }}<div class="details">{{ . }}</div>{{ end }}
+  {{ with .note }}{{ $noteid := index (findRE "[0-9]{8}" . 1) 0 }}<a class="note" href="https://pubmed.ncbi.nlm.nih.gov/{{ $noteid }}/">{{ . }}</a>{{ end }}
+  <div class="resources">
+   {{ partial "diao/paper-links.html" . }}
+   <button class="copycite js-only">{{ partial "diao/icon" "copy" }}<span aria-live="polite">Copy citation</span></button>
+  </div>
+ </article>
+ {{ end }}
+ </section>
+ {{ end }}
+ </div>
+ <div id="empty" hidden><h2>No matching publications</h2><p>Try another search term or year.</p><button class="button">Clear filters</button></div>
+ <dialog id="cite-dialog" aria-label="Copy citation"><div class="heading"><h3>Copy citation</h3><button class="icon" aria-label="Close citation" data-close>{{ partial "diao/icon" "close" }}</button></div><textarea readonly aria-label="Citation"></textarea></dialog>
+</section>

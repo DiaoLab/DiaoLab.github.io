@@ -1,0 +1,10 @@
+{{ $info := partialCached "diao/location.html" . }}
+<div class="wrap section split contact">
+ <div id="join-the-lab"><h2>Join the lab</h2>
+ {{ partial "diao/join.html" . }}
+ <p>To inquire about research opportunities, email Dr. Diao at <a href="mailto:yarui.diao@duke.edu">yarui.diao@duke.edu</a> with your CV or résumé and a brief description of your research interests.</p>
+ <a class="button" href="mailto:yarui.diao@duke.edu">{{ partial "diao/icon" "email" }}Email Dr. Diao</a></div>
+ <aside><h2>Contact us</h2><p><a href="mailto:{{ $info.email }}">{{ $info.email }}</a></p>
+ <address>Diao Lab<br>Department of Cell Biology{{ range $info.lines }}<br>{{ . }}{{ end }}</address>
+ <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query={{ $info.mapQuery }}">View map</a></aside>
+</div>

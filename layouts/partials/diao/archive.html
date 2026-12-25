@@ -1,0 +1,15 @@
+{{/* Historical announcements start with the date. A title with a stable ID makes an entry searchable. */}}
+{{ $archive := slice }}
+{{ $content := (index (site.GetPage "/post").Params.sections 1).content.text }}
+{{ range split $content "\n\n" }}
+ {{ $text := trim . " \n" }}
+ {{ $year := index (findRE "20[0-9]{2}" $text 1) 0 }}
+ {{ if not $year }}{{ continue }}{{ end }}
+ {{ $entry := dict "year" $year "text" $text }}
+ {{ with findRESubmatch `(?s)^\*\*([^*]+)\*\*\s+(?:### ([^\n]+) \{#([a-z0-9-]+)\}\n)?(.+)$` $text 1 }}
+  {{ $m := index . 0 }}
+  {{ $entry = dict "year" $year "date" (index $m 1) "title" (index $m 2) "id" (index $m 3) "text" (index $m 4) }}
+ {{ end }}
+ {{ $archive = $archive | append $entry }}
+{{ end }}
+{{ return $archive }}

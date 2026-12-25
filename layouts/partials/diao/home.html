@@ -1,0 +1,36 @@
+<section class="wrap section split intro">
+ {{ partial "diao/gallery.html" . }}
+ <div class="copy">
+  <div class="eyebrow">About us</div>
+  <h2>The Diao Lab</h2>
+  <p>We study the mechanisms that drive tissue regeneration and how aging and degenerative diseases disrupt them.</p>
+  <p>Along the way, we develop innovative genomics tools that benefit not only our own research but also the broader scientific community.</p>
+  <p>Our long-term goal is to translate our discoveries into mechanism-informed regenerative therapies that restore the body’s ability to repair damaged tissues.</p>
+  <a href="/people/" class="textlink">Meet our lab members</a>
+ </div>
+</section>
+<section class="wash featured"><div class="wrap section">
+ <div class="heading"><h2 id="representative-publications">Representative Diao Lab publications</h2><a class="textlink" href="/publication/">All publications</a></div>
+ {{ $papers := partialCached "diao/papers.html" . }}
+ {{ $names := dict "Genome Med" "Genome Medicine" "J Cell Biol" "Journal of Cell Biology" }}
+ {{ range $pmid := site.Data.diaofeatured }}
+  {{ range where $papers "pmid" $pmid }}
+   <article class="recent" id="featured-{{ .pmid }}" aria-labelledby="featured-title-{{ .pmid }}">
+    <div class="featured-journal">{{ index $names .journal | default .journal }} <span>{{ .year }}</span></div>
+    <div>
+     <h3 id="featured-title-{{ .pmid }}"><a href="/publication/#{{ .id }}">{{ .title }}</a></h3>
+     <div class="resources">{{ partial "diao/paper-links.html" . }}</div>
+    </div>
+   </article>
+  {{ else }}
+   {{ warnf "Featured publication missing from the publication list (PMID %s)" $pmid }}
+  {{ end }}
+ {{ end }}
+</div></section>
+<section class="wrap section invitation" id="join-the-lab">
+ <h2>Join the lab</h2>
+ <div>
+  {{ partial "diao/join.html" . }}
+  <a href="/contact/" class="button">How to apply</a>
+ </div>
+</section>

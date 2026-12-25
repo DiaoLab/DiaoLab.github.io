@@ -1,0 +1,10 @@
+<article class="wrap section story">
+ <a class="eyebrow" href="/post/">Lab news</a>
+ <h1>{{ .Title }}</h1>
+ {{ partial "diao/news-date.html" . }}
+ {{ if .Params.portrait }}{{ partial "diao/news-portrait.html" . }}{{ end }}
+ {{ with .Resources.GetMatch "featured*" }}{{ $photo := .Fit "1300x1100 webp q87" }}<img src="{{ $photo.RelPermalink }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="{{ $.Title }}">{{ end }}
+ <div class="prose">{{ .Content }}</div>
+ {{ if in .RelPermalink "ncb-paper" }}<a href="/publication/#paper-40962935" class="textlink">View the publication</a>{{ end }}
+ <p class="back"><a href="/post/" class="textlink">All lab news</a></p>
+</article>

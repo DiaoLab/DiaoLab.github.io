@@ -1,0 +1,5 @@
+{{- with .Params.milestone_month -}}
+ <time datetime="{{ . }}">{{ time.Format "January 2006" (printf "%s-01" .) }}</time>
+{{- else -}}
+ <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+{{- end -}}

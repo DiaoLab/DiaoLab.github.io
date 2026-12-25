@@ -1,0 +1,7 @@
+{{- with site.GetPage .Params.portrait -}}
+ {{- $name := .Title -}}
+ {{- with .Resources.GetMatch "avatar*" -}}
+  {{- $head := .Fill "500x500 Smart webp q86" -}}
+  <img class="milestone-photo" width="500" height="500" src="{{ $head.RelPermalink }}" alt="{{ $name }}">
+ {{- end -}}
+{{- end -}}
