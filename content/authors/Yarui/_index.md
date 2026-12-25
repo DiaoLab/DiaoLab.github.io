@@ -17,15 +17,15 @@ authors:
 #superuser: true
 
 # Role/position
-role: Associate Professor # of Cell Biology; Assistant Professor in Pathology; Assistant Professor in Orthopaedic Surgery; Affiliate of the Duke Regeneration Center; Member of the Duke Cancer Institute
+role: Associate Professor (Tenured)
 
 # Organizations/Affiliations
 organizations:
-  - name: 
+  - name:
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests encompass gene regulation, epigenomics, and the mechanisms of regeneration and development.
+bio: I study how gene regulation shapes cell fate during development and regeneration. I also develop genomic tools to investigate these processes.
 
 #interests:
 #  - Gene Regulation and Cell Fate Decisions
@@ -73,19 +73,32 @@ user_groups:
   - Lab Member
 ---
 
-My research program, ‘Regeneration Genomics’, is dedicated to unraveling the gene regulatory mechanisms that drive cell fate changes in development and regeneratio. In our quest to decode the fundamental principles of gene regulation, I have been developing several cutting-edge genomic tools, such as CREST-seq, CARGO-BioID, HiCAR and scHiCAR that benefit both our own research and the broader scientific community.
+My research program, “Regeneration Genomics,” explores how gene regulation drives changes in cell fate during development and regeneration. I have also led the development of genomic technologies, including CREST-seq, CARGO-BioID, HiCAR, and scHiCAR. These tools advance our own research and help the broader scientific community uncover the fundamental principles of gene regulation.
 
-My passion for this research was sparked during my PhD training with Dr. Zhenguo Wu in Hong Kong University of Science and Technology, where I explored the epigenetic mechanism underlying skeletal muscle regeneration using mice as model organisms. This experience highlighted the crucial role of non-coding gene regulatory elements, such as enhancers, in controlling stem cell fate in regeneration and many diseases. To deepen my research expertise in epigenetics and genomics, I joined Dr. Bing Ren’s lab at UCSD (now at New York Genome Center) as a Human Frontier Science Program (HFSP) Postdoctoral Fellow. As a trainee, I have published eight first-authored papers in strong journals, including PNAS, Cell Stem Cell, Dev Cell, Genome Research, Nature Methods, and Nature Genetics, demonstrating my solid training in stem cell biology, regeneration, and genomics.
+My fascination with tissue regeneration began during my PhD training with Dr. Zhenguo Wu at the Hong Kong University of Science and Technology. I studied the epigenetic mechanisms underlying skeletal muscle regeneration in mice. This work drew my attention to the role of noncoding regulatory elements, particularly enhancers, in shaping stem cell fate during regeneration and in disease.
+
+I continued my training in epigenetics and genomics as a Human Frontier Science Program (HFSP) Postdoctoral Fellow at the University of California, San Diego. There, I worked in the lab of Dr. Bing Ren, who now serves as Scientific Director and CEO of the New York Genome Center.
+
+In September 2018, after receiving eight faculty offers in the United States, I chose to establish my independent lab in Duke University’s Department of Cell Biology. We study the mechanisms of tissue regeneration using both pluripotent and adult stem cells, with a particular focus on skeletal muscle stem cells. We investigate why these mechanisms break down with age and in degenerative disorders. Our goal is to translate these discoveries into mechanism-informed regenerative therapies.
+
+Since 2018, studies led by my lab have appeared in *Journal of Cell Biology*, *Genome Medicine*, *Molecular Cell*, *Nature Genetics*, *Nature Cell Biology*, *Nature Biotechnology*, and *Cell Stem Cell*. We have also contributed to more than 20 publications through collaborations.
+
+As an independent investigator, I have received an NIH Genomic Innovator Award, a V Scholar Award from the V Foundation for Cancer Research, and a Junior Faculty Award from the Glenn Foundation for Medical Research and the American Federation for Aging Research (AFAR). Duke University School of Medicine also named me a Whitehead Scholar. In 2025, I was promoted to associate professor with tenure.
 
 [Duke Cell Biology Faculty Page](https://www.cellbio.duke.edu/profile/yarui-diao)
 
 ### Positions
 
-  - Associate Professor of Cell Biology
-  - Assistant Professor in Pathology
-  - Assistant Professor in Orthopaedic Surgery
-  - Affiliate of the Duke Regeneration Center
-  - Member of the Duke Cancer Institute
+  - Associate Professor of Cell Biology (Primary)
+  - Associate Professor in Pathology
+  - Associate Professor in Orthopaedic Surgery
+  - Associate Professor of Biomedical Engineering (BME)
+
+### Affiliations
+
+  - Affiliate of the Duke Regeneration Center (DRC)
+  - Affiliate of the Center for Advanced Genomic Technologies (CAGT)
+  - Member of the Duke Cancer Institute (DCI)
 
 ### Interests
   - Gene Regulation and Cell Fate Decisions
