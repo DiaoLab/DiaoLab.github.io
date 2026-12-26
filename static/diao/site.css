@@ -446,3 +446,6 @@ dialog::backdrop{background:#02163792;backdrop-filter:blur(4px)}
  .page-publication .tools .years select{max-width:100%}
 }
 }
+
+/* Larger homepage lab identification, including on mobile. */
+.hero .eyebrow{font-size:clamp(1rem,1.25vw,1.12rem)}
