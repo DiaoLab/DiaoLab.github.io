@@ -81,7 +81,7 @@ I continued my training in epigenetics and genomics as a Human Frontier Science 
 
 In September 2018, after receiving eight faculty offers in the United States, I chose to establish my independent lab in Duke University’s Department of Cell Biology. We study the mechanisms of tissue regeneration using both pluripotent and adult stem cells, with a particular focus on skeletal muscle stem cells. We investigate why these mechanisms break down with age and in degenerative disorders. Our goal is to translate these discoveries into mechanism-informed regenerative therapies.
 
-Since 2018, studies led by my lab have appeared in *Journal of Cell Biology*, *Genome Medicine*, *Molecular Cell*, *Nature Genetics*, *Nature Cell Biology*, *Nature Biotechnology*, and *Cell Stem Cell*. We have also contributed to more than 20 publications through collaborations.
+Over the past five years, studies led by my lab have appeared in *Mol Cell* (2022), *Nat Genet* (2023), *J Cell Biol* (2023), *Genome Med* (2023), *Nat Cell Biol* (2025), *Nat Biotechnol* (2026), and *Cell Stem Cell* (2026). We have also contributed to more than 20 publications through collaborations.
 
 As an independent investigator, I have received an NIH Genomic Innovator Award, a V Scholar Award from the V Foundation for Cancer Research, and a Junior Faculty Award from the Glenn Foundation for Medical Research and the American Federation for Aging Research (AFAR). Duke University School of Medicine also named me a Whitehead Scholar. In 2025, I was promoted to associate professor with tenure.
 
