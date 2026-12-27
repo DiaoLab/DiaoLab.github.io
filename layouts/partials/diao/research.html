@@ -1,11 +1,15 @@
 <article class="wrap section research">
  {{ $researchLogo := (resources.Get "media/logo.png").Resize "600x png" }}
+ <style>
+  .research > .research-mobile-logo { display:none; }
+  @media (max-width:750px) {
+   .research > .research-mobile-logo { display:block;width:min(300px,100%);height:auto;margin:0 0 1.4rem; }
+  }
+ </style>
+ <img class="research-mobile-logo" src="{{ $researchLogo.RelPermalink }}" width="{{ $researchLogo.Width }}" height="{{ $researchLogo.Height }}" alt="Regeneration Genomics Lab">
  <div class="leadrow">
-  <img src="{{ $researchLogo.RelPermalink }}" width="{{ $researchLogo.Width }}" height="{{ $researchLogo.Height }}" alt="Regeneration Genomics Lab" style="width:min(360px,100%);height:auto;display:block">
-  <div>
-   <h2>Regenerative biology from inside and outside the cell</h2>
-   <p class="lead" style="margin-top:.65rem">How does a stem cell decide whether to rest, divide, or differentiate? We explore how gene regulation inside the cell and signals from its tissue microenvironment, or niche, work together to guide its fate.</p>
-  </div>
+  <h2>Regenerative biology from inside and outside the cell</h2>
+  <p class="lead">How does a stem cell decide whether to rest, divide, or differentiate? We explore how gene regulation inside the cell and signals from its tissue microenvironment, or niche, work together to guide its fate.</p>
  </div>
  {{ partial "diao/research-figures.html" . }}
  <div class="heading"><h2>Research areas</h2><a href="/publication/" class="textlink">Publications</a></div>
