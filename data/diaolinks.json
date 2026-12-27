@@ -98,7 +98,6 @@
     "pmcid": "PMC2738280",
     "doi": "10.1128/mcb.00267-09"
   },
-  "In vivo Proximity & Spatial Proteomics with CRISPR Screening Identify STXBP1 as a Protective Modifier of α-synuclein Toxicity in Dopamine Neurons": {},
   "Spatial chromatin architecture and accessibility co-profiling of mammalian tissues": {
     "pmid": "42680843",
     "pmcid": "PMC13645645",
@@ -256,5 +255,9 @@
     "pmid": "25148207",
     "pmcid": "PMC4141691",
     "doi": "10.1371/journal.pone.0101725"
+  },
+  "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability": {
+    "pmid": "43227083",
+    "doi": "10.1016/j.celrep.2026.118516"
   }
 }
