@@ -55,7 +55,7 @@ sections:
         
         ## **II. Collaborations:**
 
-        **1.** Shonai D, Kent J, Okafor A, Gao Y, Parameswaran P, Bustamante E, Ramani B, Diao Y, Kampmann M, Soderblom E, Soderling S. In vivo Proximity & Spatial Proteomics with CRISPR Screening Identify STXBP1 as a Protective Modifier of α-synuclein Toxicity in Dopamine Neurons. **_Cell Reports (accepted for publication)_**.
+        **1.** Shonai D, Kent J, Okafor A, Gao Y, Bustamante E, Parameswaran P, Schiapparelli L, Ramani B, Diao Y, Kampmann M, Soderblom E, Soderling S. Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability. **_Cell Reports_**. 2026 Dec 21;46(1):118516. PMID: 43227083
 
         **2.** Wang P, Wang J, Wang Q, Youngblood MW, Cheng Y, Tao B, Wong JH-Y, Luan Y, Yu S, Swaroop A, Nandoliya KR, Najem H, Fu Y, McCortney K, Zhang D, Diao Y, Heimberger AB, Sonabend AM, Horbinski CM, Fan R, Yue F. Spatial chromatin architecture and accessibility co-profiling of mammalian tissues. **_Nat Methods_**. 2026 Sep 1.
         
