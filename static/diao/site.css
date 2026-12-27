@@ -449,3 +449,26 @@ dialog::backdrop{background:#02163792;backdrop-filter:blur(4px)}
 
 /* Larger homepage lab identification, including on mobile. */
 .hero .eyebrow{font-size:clamp(1rem,1.25vw,1.12rem)}
+
+/* People and News: match the Publications Duke stone treatment. */
+@media screen {
+  .page-people main,.page-post main{background-color:#c0b7aa;background-image:linear-gradient(rgba(245,242,236,.35),rgba(245,242,236,.35)),url('duke-stone.webp');background-size:auto,760px auto;background-repeat:repeat}
+  .page-people .people>.heading,.page-people #alumni,.page-post .coverage>.eyebrow,.page-post #lab-news{background:#fffdfa;border-radius:7px;padding:17px 23px;box-shadow:0 3px 12px #3c30291a}
+  .page-people .person,.page-post .coverage .stories article,.page-post .news>details{background:#fffdfa;border:1px solid #e4e0d8;border-radius:7px;box-shadow:0 3px 12px #3c30291a}
+  .page-people .person{padding:14px;min-width:0}
+  .page-people #alumni{margin-top:var(--gap);padding:24px 28px}
+  .page-post .coverage>.eyebrow{margin-bottom:14px}
+  .page-post .coverage .stories{gap:24px}
+  .page-post .coverage .stories article{padding:20px;min-width:0}
+  .page-post #lab-news{margin-bottom:14px}
+  .page-post .news>details{padding:0 24px;margin:0 0 14px}
+  @media(max-width:750px){
+    .page-people main,.page-post main{background-size:auto,550px auto}
+    .page-people .people>.heading,.page-post .coverage>.eyebrow,.page-post #lab-news{padding:15px 14px}
+    .page-people .person{padding:9px}
+    .page-people #alumni{padding:19px 15px}
+    .page-post .coverage .stories{gap:14px}
+    .page-post .coverage .stories article{padding:15px}
+    .page-post .news>details{padding:0 15px}
+  }
+}
