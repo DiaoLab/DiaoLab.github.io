@@ -1,4 +1,52 @@
 {{ $info := partialCached "diao/location.html" . }}
+<style>
+.duke-campus-carousel{margin-block:clamp(24px,3.5vw,48px) 0}
+.duke-campus-carousel .campus-photos{position:relative;aspect-ratio:2.15;overflow:hidden;border-radius:9px;background:#eef1f5}
+.duke-campus-carousel .campus-photos img{width:100%;height:100%;object-fit:cover;object-position:center}
+.duke-campus-carousel .campus-photos img[data-focus="right"]{object-position:65% center}
+.duke-campus-carousel .campus-controls{display:flex;align-items:center;justify-content:center;gap:4px;padding:4px 0 0}
+.duke-campus-carousel .campus-dot{display:grid;place-items:center;min-width:36px;min-height:44px;color:#123f93}
+.duke-campus-carousel .campus-dot::before{content:"";width:9px;height:9px;border-radius:50%;background:#c0cbdc}
+.duke-campus-carousel .campus-dot[aria-pressed="true"]::before{background:#123f93;width:23px;border-radius:10px}
+.duke-campus-carousel .campus-toggle{font-weight:650;font-size:.88rem;color:#123f93;min-height:44px;padding-inline:8px;margin-left:5px}
+.duke-campus-carousel + .contact{padding-top:clamp(24px,3.5vw,48px)}
+@media(max-width:750px){.duke-campus-carousel .campus-photos{aspect-ratio:1.48}.duke-campus-carousel .campus-dot{min-width:30px}.duke-campus-carousel{margin-top:20px}}
+@media(prefers-reduced-motion:no-preference){.duke-campus-carousel img:not([hidden]){animation:campus-reveal .5s ease-out}@keyframes campus-reveal{from{opacity:.45}to{opacity:1}}}
+</style>
+<section class="wrap duke-campus-carousel" aria-label="Duke University campus photographs">
+ <div class="campus-photos">
+  <img src="/diao/duke-chapel-aerial.webp" width="1200" height="675" alt="Duke Chapel and West Campus from above at dawn" decoding="async">
+  <img src="/diao/duke-cloister.webp" width="1024" height="683" alt="Sunlit Gothic stone arches on Duke’s campus" decoding="async" hidden>
+  <img src="/diao/duke-chapel-sunset.webp" width="1536" height="733" alt="Duke Chapel and the campus at sunset" data-focus="right" decoding="async" hidden>
+  <img src="/diao/duke-gardens.png" width="678" height="452" alt="Red bridge and cherry blossoms at Sarah P. Duke Gardens" decoding="async" hidden>
+  <img src="/diao/duke-autumn.jpeg" width="1140" height="755" alt="Duke Chapel framed by autumn trees along Chapel Drive" decoding="async" hidden>
+ </div>
+ <div class="campus-controls" hidden>
+  <button type="button" class="campus-dot" aria-label="Campus photo 1 of 5" aria-pressed="true"></button>
+  <button type="button" class="campus-dot" aria-label="Campus photo 2 of 5" aria-pressed="false"></button>
+  <button type="button" class="campus-dot" aria-label="Campus photo 3 of 5" aria-pressed="false"></button>
+  <button type="button" class="campus-dot" aria-label="Campus photo 4 of 5" aria-pressed="false"></button>
+  <button type="button" class="campus-dot" aria-label="Campus photo 5 of 5" aria-pressed="false"></button>
+  <button type="button" class="campus-toggle" aria-label="Pause campus slideshow">Pause</button>
+ </div>
+</section>
+<script>
+(function(){
+ const gallery=document.querySelector('.duke-campus-carousel');
+ if(!gallery)return;
+ const photos=Array.from(gallery.querySelectorAll('.campus-photos img'));
+ const dots=Array.from(gallery.querySelectorAll('.campus-dot'));
+ const toggle=gallery.querySelector('.campus-toggle');
+ const controls=gallery.querySelector('.campus-controls');
+ let current=0,timer=null,playing=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function show(index){current=(index+photos.length)%photos.length;photos.forEach((photo,i)=>{photo.hidden=i!==current;dots[i].setAttribute('aria-pressed',String(i===current));});}
+ function sync(){clearInterval(timer);timer=null;toggle.textContent=playing?'Pause':'Play';toggle.setAttribute('aria-label',playing?'Pause campus slideshow':'Play campus slideshow');if(playing&&!document.hidden)timer=setInterval(()=>show(current+1),5000);}
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>{playing=false;show(i);sync();}));
+ toggle.addEventListener('click',()=>{playing=!playing;sync();});
+ document.addEventListener('visibilitychange',sync);
+ controls.hidden=false;sync();
+})();
+</script>
 <div class="wrap section split contact">
  <div id="join-the-lab"><h2>Join the lab</h2>
  {{ partial "diao/join.html" . }}
