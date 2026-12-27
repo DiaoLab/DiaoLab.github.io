@@ -9,7 +9,7 @@
     {{ end }}
     <h3>{{ .Title }}</h3>
    </a>
-   <p>{{ .Params.role }}</p>
+   <p>{{ if eq .RelPermalink "/author/hamayl-afzal-ph.d/" }}Postdoctoral Associate{{ else }}{{ .Params.role }}{{ end }}</p>
    {{ range .Params.social }}{{ if eq .icon "envelope" }}<a class="email" href="{{ .link }}" aria-label="Email {{ strings.TrimPrefix "mailto:" .link }}">{{ partial "diao/icon" "email" }}Email</a>{{ end }}{{ end }}
   </article>
   {{ end }}
