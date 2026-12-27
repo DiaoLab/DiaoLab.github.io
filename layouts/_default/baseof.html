@@ -35,7 +35,7 @@
 <link rel="icon" href="{{ $icon.RelPermalink }}">
 <link rel="preload" href="/diao/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/diao/source-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/diao/site.css">
+<link rel="stylesheet" href="/diao/site.css?v={{ readFile "static/diao/site.css" | sha256 }}">
 <script src="/diao/site.js" defer></script>
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="Diao Lab" href="{{ .RelPermalink }}">{{ end }}
 {{ partialCached "diao/search-index.html" . }}
