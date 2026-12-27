@@ -1,4 +1,6 @@
 <article class="wrap section research">
+ {{ $researchLogo := (resources.Get "media/logo.png").Resize "600x png" }}
+ <img src="{{ $researchLogo.RelPermalink }}" width="{{ $researchLogo.Width }}" height="{{ $researchLogo.Height }}" alt="Regeneration Genomics Lab" style="width:min(300px,100%);height:auto;margin:0 0 1.4rem">
  <div class="leadrow">
   <h2>Regenerative biology from inside and outside the cell</h2>
   <p class="lead">How does a stem cell decide whether to rest, divide, or differentiate? We explore how gene regulation inside the cell and signals from its tissue microenvironment, or niche, work together to guide its fate.</p>
