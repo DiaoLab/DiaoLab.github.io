@@ -34,7 +34,18 @@
    {{ if gt (len $list) 6 }}<button class="byline js-only" aria-expanded="false">All {{ len $list }} authors</button>{{ end }}</div>
   {{ end }}
   {{ with .details }}<div class="details">{{ . }}</div>{{ end }}
+  {{/* Additional companion articles with independent destinations. Existing citation notes remain the fallback. */}}
+  {{ $companions := dict
+     "paper-41714417" (slice (dict "label" "Tools of the Trade in Nature Reviews Genetics (PMID: 42162321)" "url" "https://pubmed.ncbi.nlm.nih.gov/42162321/"))
+     "paper-37474847" (slice (dict "label" "Research Briefing in Nature Genetics (PMID: 37474848)" "url" "https://pubmed.ncbi.nlm.nih.gov/37474848/") (dict "label" "Spotlight in Molecular Cell (PMID: 39983671)" "url" "https://pubmed.ncbi.nlm.nih.gov/39983671/"))
+     "paper-31501517" (slice (dict "label" "Research Highlight in Nature Index" "url" "https://www.nature.com/nature-index/article/10.1038/s41588-019-0494-8"))
+     "paper-28417999" (slice (dict "label" "News & Views in Nature Genetics: Promoting transcription over long distances (PMID: 28656981)" "url" "https://pubmed.ncbi.nlm.nih.gov/28656981/"))
+  }}
+  {{ if index $companions .id }}
+   {{ range index $companions .id }}<a class="note" href="{{ .url }}">{{ .label }}</a>{{ end }}
+  {{ else }}
   {{ with .note }}{{ $noteid := index (findRE "[0-9]{8}" . 1) 0 }}<a class="note" href="https://pubmed.ncbi.nlm.nih.gov/{{ $noteid }}/">{{ . }}</a>{{ end }}
+  {{ end }}
   <div class="resources">
    {{ partial "diao/paper-links.html" . }}
    <button class="copycite js-only">{{ partial "diao/icon" "copy" }}<span aria-live="polite">Copy citation</span></button>
