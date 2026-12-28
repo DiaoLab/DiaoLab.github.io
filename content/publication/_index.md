@@ -13,7 +13,7 @@ sections:
         
         ## **I. Publications led by us:**
 
-        **1.** Afzal H, Rotstein T, Biswas DD, Lin X, Khodabukus A, Luo W, Xu Y, Frair EC, Li Y, Chen J, Kuang S, Flanigan KM, Bursac N, ElMallah MK, Gersbach CA, Diao Y. Niche-reprogramming CAR T therapy improves skeletal muscle regeneration and function in preclinical murine models of Duchenne muscular dystrophy. **_Cell Stem Cell_**. 2026 Oct 29:S1934-5909(26)00385-1. PMID: 42956744
+        **1.** Afzal H, Rotstein T, Biswas DD, Lin X, Khodabukus A, Luo W, Xu Y, Frair EC, Li Y, Chen J, Kuang S, Flanigan KM, Bursac N, ElMallah MK, Gersbach CA, Diao Y. Niche-reprogramming CAR T therapy improves skeletal muscle regeneration and function in preclinical murine models of Duchenne muscular dystrophy. **_Cell Stem Cell_**. 2026 Oct 29:S1934-5909(26)00385-1. PMID: 42956744. **Preview in _Cell Stem Cell_:** Immunotherapy flexes its muscles against Duchenne muscular dystrophy (PMID: 43132021)
 
         **2.** Xu Y, Wei X. Single-cell trimodal profiling with scHiCAR. **_Nature Reviews Genetics_**. 2026 May 20;27(9):663-664. PMID: 42162321
 
