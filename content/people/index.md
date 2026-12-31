@@ -33,6 +33,7 @@ sections:
         | Name | Position | Time | Current position or affiliation |
         |---|---|---|---|
         | Inessa Chandra | Lab Technician | 2018-2019 | PhD Student, University of Southern California, CA |
+        | Mingkuan Xu | Undergraduate Student (Independent Study) | 2018-2019 | M.S. in Biostatistics, Columbia University |
         | Yu Xiang | Postdoctoral&nbsp;Associate | 2018-2022| Lead Bioinformatician, Natera Inc., CA |
         | Tongyu Sun | Postdoctoral&nbsp;Associate | 2019-2024 | Assistant Professor, Nanjing University, China |
         | Xin Lin | Postdoctoral&nbsp;Associate | 2019-2025 | Senior Scientist, Simcere of America, MA|
