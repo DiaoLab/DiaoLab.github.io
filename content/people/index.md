@@ -39,7 +39,7 @@ sections:
         |	Derek&nbsp;Peters | Postdoctoral&nbsp;Associate | 2020-2024 | Biomedical Scientist, Durham, NC |
         | Arinze&nbsp;Okafor | PhD&nbsp;Student | 2021-2025 | Postdoctoral Associate, Perlmutter Cancer Center, NYU Langone Health |
         | Duc Tran | Research&nbsp;Technician | 2022-2024 | PhD Student, Cell and Molecular Biology program at Duke University |
-        | Felipe Ferraz | Undergraduate Student (Independent Study and Honors Thesis) | 2022-2023 | — |
+        | Felipe Ferraz | Undergraduate Student (Independent Study and Honors Thesis) | 2022-2023 | M.S. in Medical Sciences, University of South Florida |
         | Dongchan Yang | Postdoctoral Fellow | 2023-2025 | Research Professor, Dongguk University |
         | Xiaolin Wei | Postdoctoral&nbsp;Associate | 2018-2025 | Transitioned to Dr. Zhichao Xu's laboratory at McGovern Medical School due to NIH funding delays/disruptions in 2025 |
         |	Lizhi Yi | Postdoctoral&nbsp;Associate | 2022-2025 | Transitioned to Dr. Wenbo Li's laboratory at McGovern Medical School due to NIH funding delays/disruptions in 2025 |
