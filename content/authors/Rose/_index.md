@@ -7,6 +7,10 @@ authors:
   - Rose
 superuser: false
 role: Undergraduate Student
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: mailto:rose.zhu@duke.edu
 user_groups:
   - Lab Member
 ---
